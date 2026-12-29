@@ -1,0 +1,19 @@
+# SQL Server / SSMS / VS Code / Visual Studio
+.vs/
+*.suo
+*.user
+*.bak
+*.mdf
+*.ldf
+*.dacpac
+
+# OS & Office temp files
+.DS_Store
+Thumbs.db
+~$*
+
+# Python / IDE
+__pycache__/
+*.pyc
+.venv/
+.idea/
